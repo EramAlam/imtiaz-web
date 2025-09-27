@@ -1,0 +1,334 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+.navbar .logo-img{
+    height: 80px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+.nav-links li{
+    margin: 0 15px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.nav-links a:hover{
+    text-decoration-line: inherit;
+}
+.title {
+  position: relative;
+  display: inline-block;
+  color: rgb(1, 1, 1);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background-color: rgb(255, 255, 255);
+  transform: translateX(-50%);
+  transition: width 0.4s ease-in-out;
+}
+.title:hover::after {
+  width: 100%;
+}
+.contact{
+    font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  background-color:  #5188d4;
+  border-radius: 20px;
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.contact a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;   
+  cursor: pointer;
+  position: relative;   
+  padding-bottom: 5px;  
+}
+
+
+.dropbtn::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transform: translateX(-50%);
+  transition: width 0.4s ease-in-out;
+}
+
+.dropbtn:hover::after {
+  width: 100%;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #ffffff; /* dropdown background black */
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: rgb(135, 132, 132);  /* links visible on black bg */
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background: #1e73e8; 
+  color: #ffffff;
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+/* navebar ends */
+
+/* header starts */
+.first{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    margin: 100px;
+    padding-bottom: 100px;
+    font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+.main{
+  background-color: #3746cc;
+}
+
+
+
+.container {
+  width: 300px;   /* set fixed card size */
+  height: 350px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease;
+}
+
+.container:hover .flip-card {
+  transform: rotateY(180deg); /* horizontal flip */
+}
+
+.front, .back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Front side */
+.front {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #0b2c3f;
+  color: white;
+  overflow: hidden; /* prevents extra spacing */
+}
+
+.front img {
+  width: 100%;      /* stretch across */
+  height: 100%;     /* cover full height */
+  object-fit: cover; /* crop without distortion */
+  border-radius: 10px;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 20%;
+  text-align: center;
+  color: white;
+}
+
+.overlay-text h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.overlay-text p {
+  margin: 5px 0 0;
+  font-size: 1rem;
+}
+
+/* Back side */
+.back {
+  background-color: #0939ff;  /* blue like your screenshot */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  transform: rotateY(180deg);
+}
+
+.back p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+
+.red{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 17px;
+}
+.red1{
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+.red2{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+/* index footer */
+.inside2{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.inside1{
+  display: flex;
+  gap: 40px;
+  padding: 80px;
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: white;
+}
+.logo{
+  height: 100px;
+}
+.list-style{
+  list-style: none;
+}
+.list-pat{
+  color: #9a9999;
+  font-size: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.inside3{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.inside4{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: black;
+  color: #666464;
+  padding: 50px;
+  gap: 30px;
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.inside5{
+  display: flex;
+  gap: 30px;
+}
+.blue a{
+  text-decoration: none;
+  color: #666464;
+}
+.blue a:hover {
+    color: white;
+}
+.titl {
+  position: relative;
+  display: inline-block;
+  color: #9a9999;
+  font-size: 17px;
+  cursor: pointer;
+  text-decoration: none; /* remove default underline */
+}
+
+.titl::after {
+  content: "";
+  position: absolute;
+  right: 0;           /* anchor to the right */
+  bottom: -5px;       /* position under the text */
+  width: 0;           /* start invisible */
+  height: 3px;
+  background-color: #9a9999;
+  transition: width 0.4s ease-in-out;
+}
+
+.titl:hover::after {
+  width: 100%;        /* expands fully */
+  left: 0;            /* cover full width */
+}
+/* index footer ends */
